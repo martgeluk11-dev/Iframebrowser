@@ -1,56 +1,31 @@
 # Playfield
 
-A responsive browser-game discovery platform foundation, built as a lightweight static site and deployed on Cloudflare Workers.
+A responsive browser-game discovery platform with a Cloudflare Worker frontend and a centralized Cloudflare D1 catalog.
 
-## Development stages
+## Architecture
 
-### Stage 1 — Discovery foundation
-- Responsive desktop, tablet and mobile navigation
-- Featured-game hero with slide controls
-- Data-driven game catalogue and reusable game cards
-- Category browsing, search, collection pages and sorting
-- Favorites and recently viewed catalogue entries saved locally
-- Placeholder routes for sign-in, about, contact, privacy and terms
+- `index.html` — responsive Playfield interface and reusable game page template.
+- `worker.js` — Cloudflare Worker entry point; serves the website and routes `/api/*`.
+- `catalog-api.js` — D1-backed catalog API, validation, search, filters, sorting and CRUD.
+- `database/schema.sql` — relational catalog schema and indexes.
+- `docs/catalog-api.md` — API reference and game record format.
 
-### Stage 2 — Individual game pages
-- Reusable game detail/player template routed by game slug
-- Responsive 16:9 player area with configurable aspect ratio
-- Explicit HTTPS iframe configuration; no game is embedded by default
-- Fullscreen and reload controls
-- Optional provider-specific mute messaging via an explicitly configured `postMessage` contract
-- Loading, timeout and iframe error states
-- Description, tags, category, optional developer, favorites and share action
-- Related, popular, recent and recommended catalogue sections
+## Database
 
-No game URLs are configured yet. A provider must explicitly permit embedding before setting `allowEmbedding: true`. Some websites block framing through their security headers; the page cannot override those restrictions. Cross-origin iframe load events also cannot reliably prove that the game itself rendered successfully.
+Cloudflare D1 database: `playfield-games` (EU jurisdiction, automatic read replication). The production catalog currently contains 26 placeholder entries across 16 categories. No real external game URLs or iframe embeds are configured.
 
-## Configure a game embed
+## API
 
-Add an embed object to the relevant game entry in `index.html` only after verifying the provider's embedding permission:
+- `GET /api/games` — search, filter, sort and paginate games.
+- `GET /api/games/:slug` — retrieve a game.
+- `GET /api/games/:slug/similar` — retrieve similar games.
+- `GET /api/categories` — categories and counts.
+- `POST /api/games`, `PATCH /api/games/:id`, `PUT /api/games/:id`, `DELETE /api/games/:id` — admin CRUD protected by the Worker secret `ADMIN_API_KEY`.
 
-```js
-{
-  id: "example-game",
-  title: "Example Game",
-  category: "Arcade",
-  rating: "4.8",
-  art: 0,
-  desc: "A short game description.",
-  embed: {
-    url: "https://games.example.com/embed/example",
-    allowEmbedding: true,
-    aspectRatio: 16 / 9,
-    allow: "fullscreen; gamepad; autoplay"
-  }
-}
-```
-
-Mute controls are shown only when a provider-specific message contract is supplied, with a `targetOrigin` matching the iframe URL's origin and explicit mute/unmute messages.
-
-## Run locally
-
-Open `index.html` in a browser. No build step or dependencies are required.
+See [Catalog API documentation](docs/catalog-api.md).
 
 ## Hosting
 
-Cloudflare Worker: https://playfield-games.martgeluk11.workers.dev
+https://playfield-games.martgeluk11.workers.dev
+
+The Worker uses a D1 binding named `DB`. Keep the admin key as a Cloudflare Worker secret; never expose it to client-side code.
