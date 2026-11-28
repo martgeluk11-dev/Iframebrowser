@@ -1,6 +1,6 @@
 # Playfield
 
-A responsive browser-game discovery platform foundation, built as a lightweight static site for Cloudflare Pages.
+A responsive browser-game discovery platform foundation, built as a lightweight static site and deployed on Cloudflare Workers.
 
 ## First development stage
 
@@ -19,4 +19,4 @@ Open `index.html` in a browser. No build step or dependencies are required.
 
 ## Hosting
 
-Cloudflare Pages project: `playfield-games` (`playfield-games.pages.dev`).
+Cloudflare Worker: https://playfield-games.martgeluk11.workers.dev
