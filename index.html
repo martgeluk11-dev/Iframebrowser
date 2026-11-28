@@ -94,7 +94,7 @@
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
-const categories=[["Action","⚔"],["Adventure","⌁"],["Arcade","▦"],["Puzzle","▧"],["Racing","◉"],["Sports","⚽"],["Creative","✎"],["Strategy","♟"],["Simulation","▤"],["Multiplayer","♧"],["Casual","✳"],["Idle","◷"],["Horror","☾"],["Platformer","▣"],["Skill","◇"],[".IO","●"]];
+let categories=[["Action","⚔"],["Adventure","⌁"],["Arcade","▦"],["Puzzle","▧"],["Racing","◉"],["Sports","⚽"],["Creative","✎"],["Strategy","♟"],["Simulation","▤"],["Multiplayer","♧"],["Casual","✳"],["Idle","◷"],["Horror","☾"],["Platformer","▣"],["Skill","◇"],[".IO","●"]];
 let games=[];
 const collections=[
 {title:"Trending Games",key:"trending",ids:["neon-drift","wild-arena","mech-brawl","deep-space-io","orbit-run","dash-district"]},
@@ -174,7 +174,7 @@ else{const pages={about:["About Playfield","A home for great browser games. Play
 content.innerHTML=html;updateActiveNav();if(route.startsWith("/game/"))initGamePlayer(decodeURIComponent(route.slice(6).split("/")[0]||""));window.scrollTo({top:0,behavior:"instant"});
 }
 async function catalogRequest(path){const r=await fetch(path,{headers:{accept:"application/json"}});const data=await r.json();if(!r.ok)throw Error(data.error||"Catalog request failed.");if(data.data&&Array.isArray(data.data))for(const g of data.data)if(g&&g.id&&!games.some(x=>x.id===g.id))games.push(g);return data}
-async function loadCatalog(){const data=await catalogRequest("/api/games?limit=60&sort=featured");games=data.data;routePage();updateFavButtons()}
+async function loadCatalog(){const data=await catalogRequest("/api/games?limit=60&sort=featured");games=data.data;const categoryResult=await catalogRequest("/api/categories");const icons=new Map(categories.map(c=>[c[0],c[1]]));categories=categoryResult.data.map(c=>[c.name,icons.get(c.name)||"◇"]);document.getElementById("desktopSidebar").innerHTML=sidebarMarkup();document.getElementById("drawerContent").innerHTML=sidebarMarkup();routePage();updateFavButtons()}
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 let favorites=JSON.parse(localStorage.getItem("playfield-favorites")||"[]");let recent=JSON.parse(localStorage.getItem("playfield-recent")||"[]");
 function updateActiveNav(){const route=location.hash.replace(/^#/, "")||"/";document.querySelectorAll(".side-link").forEach(el=>{el.classList.toggle("active",el.dataset.route===route||(el.dataset.category&&route==="/category/"+encodeURIComponent(el.dataset.category))) });document.querySelectorAll(".nav-link").forEach(el=>el.classList.toggle("active",el.getAttribute("href")==="#"+route||(route==="/"&&el.getAttribute("href")==="#/")))}
