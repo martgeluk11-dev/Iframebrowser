@@ -24,6 +24,7 @@ Query parameters:
 | `q` | Search title, slug, description, category and tags |
 | `category` | Exact category name |
 | `tag` | Tag slug |
+| `control` | Supported-control slug |
 | `featured`, `verified`, `mobile`, `multiplayer` | Boolean filters |
 | `embedStatus` | Embed state |
 | `availability` | Availability state |
@@ -91,6 +92,10 @@ The admin key is a Worker secret. Never put it in `index.html`, browser JavaScri
 ```
 
 Game and iframe URLs must use HTTPS. Setting `embedStatus: "allowed"` additionally requires an iframe URL and `embedPermissions.allowEmbedding: true`. This is an explicit catalog assertion; the API does not bypass provider frame restrictions.
+
+## Reusable catalog helpers
+
+The module exports `addGame`, `editGame`, `removeGame`, `searchGames`, `filterGames`, `sortGames`, `getGamesByCategory`, and `getSimilarGames`. These helpers accept the D1 database binding and can also be reused by future trusted Worker routes or admin tools.
 
 ## Frontend integration
 
