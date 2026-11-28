@@ -22,6 +22,13 @@
 .game-player-shell{background:#080a0e;border:1px solid #343a45;border-radius:12px;overflow:hidden;box-shadow:0 12px 35px #0003}
 .game-player-stage{position:relative;width:100%;aspect-ratio:16/9;min-height:220px;max-height: min(72vh,760px);background:#080a0e;display:grid;place-items:center;overflow:hidden}
 .game-player-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#080a0e}
+.game-player-shell.is-expanded{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;border:0;border-radius:0;background:#080a0e}
+.game-player-shell.is-expanded .game-player-stage{flex:1;min-height:0;max-height:none;aspect-ratio:auto}
+.game-player-shell.is-expanded .player-toolbar{flex:none;padding-bottom:max(7px,env(safe-area-inset-bottom))}
+.game-player-shell:fullscreen{width:100%;height:100%;max-width:none;max-height:none;border:0;border-radius:0;display:flex;flex-direction:column;background:#080a0e}
+.game-player-shell:fullscreen .game-player-stage{flex:1;min-height:0;max-height:none;aspect-ratio:auto}
+.game-player-shell:fullscreen .player-toolbar{flex:none}
+
 .player-placeholder{max-width:440px;padding:30px;text-align:center;display:flex;align-items:center;flex-direction:column;gap:10px}
 .player-placeholder-icon{width:54px;height:54px;border:1px solid #39414d;border-radius:14px;display:grid;place-items:center;color:var(--accent);background:#171c22}
 .player-placeholder-icon svg{width:25px;height:25px}
@@ -144,7 +151,7 @@ function renderGamePage(game,similarList=[],popularList=[],recommendedList=[]){
  const recommendations=(recommendedList.length?recommendedList:collections.find(c=>c.key==="recommended").ids.map(id=>games.find(g=>g.id===id)).filter(Boolean)).filter(g=>g.id!==game.id).slice(0,4);
  const mute=!!(embed&&embed.muteControl&&embed.muteControl.targetOrigin===embed.origin&&embed.muteControl.muteMessage&&embed.muteControl.unmuteMessage);
  const player=embed
-  ?'<div class="player-placeholder" id="playerLoading"><div class="player-placeholder-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 5.5h8a4 4 0 0 1 3.8 2.8l1.2 4.1a3 3 0 0 1-4.9 3l-2.1-1.8h-4l-2.1 1.8a3 3 0 0 1-4.9-3l1.2-4.1A4 4 0 0 1 8 5.5Z"/><path d="M8 9v4m-2-2h4"/></svg></div><strong>Loading '+escapeHtml(game.title)+'…</strong><p>Connecting to the game provider.</p></div><iframe id="gameIframe" title="'+escapeHtml(game.title)+' game" src="'+escapeHtml(embed.url)+'" allow="fullscreen; autoplay; gamepad; pointer-lock" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>'
+  ?'<div class="player-placeholder" id="playerLoading"><div class="player-placeholder-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 5.5h8a4 4 0 0 1 3.8 2.8l1.2 4.1a3 3 0 0 1-4.9 3l-2.1-1.8h-4l-2.1 1.8a3 3 0 0 1-4.9-3l1.2-4.1A4 4 0 0 1 8 5.5Z"/><path d="M8 9v4m-2-2h4"/></svg></div><strong>Loading '+escapeHtml(game.title)+'…</strong><p>Connecting to the game provider.</p></div><iframe id="gameIframe" title="'+escapeHtml(game.title)+' game" src="'+escapeHtml(embed.url)+'" allow="fullscreen *; autoplay *; gamepad *; picture-in-picture *" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>'
   :'<div class="player-placeholder"><div class="player-placeholder-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4Z"/></svg></div><strong>Game not available yet</strong><p>This title is part of the Playfield catalogue, but a verified, iframe-compatible game URL has not been configured. The game will appear here once its provider permits embedding.</p></div>';
  const status=embed?'<div class="player-status loading" id="playerStatus"><span class="player-status-dot"></span><span id="playerStatusText">Connecting to game…</span></div>':'<div class="player-status" id="playerStatus"><span class="player-status-dot"></span><span id="playerStatusText">Preview only · No game provider configured</span></div>';
  const relatedSection=(title,key,list)=>list.length?'<section class="section"><div class="section-head"><h2 class="section-title"><span class="accent-line"></span>'+title+'</h2><a class="view-all" href="#/collection/'+key+'">View all <span aria-hidden="true">›</span></a></div><div class="game-row">'+list.map(gameCard).join("")+'</div></section>':"";
@@ -155,7 +162,7 @@ function initGamePlayer(slug){
  if(gameLoadTimer){clearTimeout(gameLoadTimer);gameLoadTimer=null}
  const game=games.find(g=>g.id===slug||g.slug===slug);const embed=safeEmbedConfig(game);if(!embed)return;
  const frame=document.getElementById("gameIframe");if(!frame)return;
- frame.addEventListener("load",()=>{if(location.hash==="#/game/"+slug){if(gameLoadTimer){clearTimeout(gameLoadTimer);gameLoadTimer=null}const loading=document.getElementById("playerLoading");if(loading)loading.remove();setPlayerStatus("ready","Game frame loaded · If the player stays blank, the provider may block embedding.");}});
+ frame.addEventListener("load",()=>{if(location.hash==="#/game/"+slug){if(gameLoadTimer){clearTimeout(gameLoadTimer);gameLoadTimer=null}const loading=document.getElementById("playerLoading");if(loading)loading.remove();setPlayerStatus("ready","Provider frame loaded · If the game is blank, the provider may block embedding.");}});
  frame.addEventListener("error",()=>{if(location.hash==="#/game/"+slug){if(gameLoadTimer)clearTimeout(gameLoadTimer);setPlayerStatus("error","The game could not be loaded. The provider may be unavailable or block iframe access.");}});
  gameLoadTimer=setTimeout(()=>{if(location.hash==="#/game/"+slug){const loading=document.getElementById("playerLoading");if(loading)loading.remove();setPlayerStatus("error","The game is taking too long to respond. Try reloading or check provider availability.");}},18000);
 }
@@ -189,7 +196,21 @@ const slide=e.target.closest("[data-slide]");if(slide){featuredIndex=Number(slid
 if(e.target.closest("#heroPrev")){featuredIndex=(featuredIndex+featured.length-1)%featured.length;routePage();return}
 if(e.target.closest("#heroNext")){featuredIndex=(featuredIndex+1)%featured.length;routePage();return}
 if(e.target.closest("#reloadGame")){const frame=document.getElementById("gameIframe");if(frame){setPlayerStatus("loading","Reloading game…");const loading=document.getElementById("playerLoading");if(!loading){const p=document.createElement("div");p.id="playerLoading";p.className="player-placeholder";p.innerHTML='<strong>Reloading game…</strong>';document.getElementById("gamePlayerStage").appendChild(p)}frame.src=frame.src;initGamePlayer(decodeURIComponent((location.hash.replace(/^#\/game\//,"").split("/")[0]||"")))}return}
-if(e.target.closest("#fullscreenGame")){const stage=document.getElementById("gamePlayerStage");if(stage?.requestFullscreen)stage.requestFullscreen().catch(()=>toast("Fullscreen is unavailable in this browser"));return}
+if(e.target.closest("#fullscreenGame")){
+ const shell=document.querySelector(".game-player-shell"),btn=document.getElementById("fullscreenGame");
+ if(!shell||!btn)return;
+ const expanded=shell.classList.contains("is-expanded")||document.fullscreenElement===shell;
+ if(expanded){
+  if(document.fullscreenElement===shell&&document.exitFullscreen)document.exitFullscreen().catch(()=>{});
+  shell.classList.remove("is-expanded");btn.querySelector("span").textContent="Fullscreen";btn.setAttribute("aria-label","Enter fullscreen");
+ }else{
+  const enterFallback=()=>{shell.classList.add("is-expanded");btn.querySelector("span").textContent="Exit fullscreen";btn.setAttribute("aria-label","Exit fullscreen")};
+  if(shell.requestFullscreen){
+   try{const p=shell.requestFullscreen();if(p&&typeof p.then==="function")p.then(()=>{btn.querySelector("span").textContent="Exit fullscreen";btn.setAttribute("aria-label","Exit fullscreen")}).catch(enterFallback);else enterFallback()}catch{enterFallback()}
+  }else enterFallback();
+ }
+ return
+}
 if(e.target.closest("#muteGame")){const id=decodeURIComponent((location.hash.replace(/^#\/game\//,"").split("/")[0]||""));const game=games.find(g=>g.id===id),cfg=safeEmbedConfig(game),btn=document.getElementById("muteGame"),frame=document.getElementById("gameIframe");if(cfg?.muteControl&&frame&&btn){const muted=btn.dataset.muted!=="true";frame.contentWindow.postMessage(muted?cfg.muteControl.muteMessage:cfg.muteControl.unmuteMessage,cfg.origin);btn.dataset.muted=String(muted);btn.querySelector("span").textContent=muted?"Unmute":"Mute";btn.setAttribute("aria-label",muted?"Unmute game":"Mute game")}return}
 if(e.target.closest("#loadMoreGames")){const btn=e.target.closest("#loadMoreGames");if(!browseParams)return;btn.disabled=true;btn.textContent="Loading…";const params=new URLSearchParams(browseParams);params.set("page",String(browsePageNumber+1));fetch("/api/games?"+params.toString()).then(r=>r.json()).then(result=>{if(!result.data)throw Error(result.error||"Could not load more games");const grid=document.getElementById("browseGrid");for(const g of result.data){if(!games.some(x=>x.id===g.id))games.push(g);grid.insertAdjacentHTML("beforeend",gameCard(g))}browsePageNumber++;if(!result.pagination.hasMore)btn.remove();else{btn.disabled=false;btn.textContent="Load more games"}updateFavButtons()}).catch(err=>{btn.disabled=false;btn.textContent="Try again";toast(err.message)});return}
 if(e.target.closest("#shareGame")){const url=location.href;const title=document.querySelector(".game-heading h1")?.textContent||"Playfield game";if(navigator.share){navigator.share({title:"Play "+title+" on Playfield",url}).catch(()=>{})}else if(navigator.clipboard?.writeText){navigator.clipboard.writeText(url).then(()=>toast("Game link copied")).catch(()=>toast("Could not copy link"))}else{toast("Sharing is not supported in this browser")}return}
