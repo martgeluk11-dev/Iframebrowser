@@ -139,8 +139,8 @@ function recordPlay(id){if(!id)return;interactionProfile.games??={};const x=inte
 function recordCategory(slug){if(!slug)return;interactionProfile.categories??={};const x=interactionProfile.categories[slug]||{visits:0,lastVisited:0};if(Date.now()-(x.lastVisited||0)>30000){x.visits++;x.lastVisited=Date.now();interactionProfile.categories[slug]=x;saveProfile()}}
 function recordSearch(q){q=String(q||"").trim().toLowerCase();if(q.length<2)return;interactionProfile.searches=[{q,at:Date.now()},...(interactionProfile.searches||[]).filter(x=>x.q!==q)].slice(0,30);saveProfile()}
 let activePlaySession=null;
-function flushPlayTime(){if(!activePlaySession)return;const now=Date.now(),seconds=Math.min(120,Math.max(0,Math.floor((now-activePlaySession.started)/1000)));if(seconds>0){interactionProfile.games??={};const x=interactionProfile.games[activePlaySession.id]??{plays:0,seconds:0,lastPlayed:0};x.seconds=(x.seconds||0)+seconds;interactionProfile.games[activePlaySession.id]=x;saveProfile()}activePlaySession.started=now}
-function startPlaySession(id){if(activePlaySession?.id===id)return;flushPlayTime();activePlaySession=id?{id,started:Date.now()}:null}
+function flushPlayTime(){if(!activePlaySession)return;const now=Date.now(),seconds=Math.max(0,Math.floor((now-activePlaySession.started)/1000));if(seconds>0){interactionProfile.games??={};const x=interactionProfile.games[activePlaySession.id]??{plays:0,seconds:0,lastPlayed:0};x.seconds=(x.seconds||0)+seconds;interactionProfile.games[activePlaySession.id]=x;saveProfile()}activePlaySession.started=now}
+function startPlaySession(id){if(activePlaySession?.id===id)return;flushPlayTime();if(id)recordPlay(id);activePlaySession=id?{id,started:Date.now()}:null}
 document.addEventListener("visibilitychange",()=>{if(document.hidden)flushPlayTime();else if(activePlaySession)activePlaySession.started=Date.now()});
 window.addEventListener("pagehide",flushPlayTime);
 function gameFreshness(g){const t=Date.parse(g.createdAt||g.releaseDate||"");if(!Number.isFinite(t))return 0;return Math.max(0,1-(Date.now()-t)/(1000*60*60*24*90))}
@@ -150,7 +150,7 @@ function recScore(g,mode="personal",exclude=new Set()){
  const catWeights=interactionProfile.categories||{},gameWeights=interactionProfile.games||{};
  let category=0,tag=0,history=0;
  for(const c of cats)category+=Math.min(3,(catWeights[slugify(c)]?.visits||catWeights[c]?.visits||0)*.35);
- for(const [id,x] of Object.entries(gameWeights)){if(!x.plays&&!x.seconds)continue;const played=games.find(v=>v.id===id);if(!played)continue;const pc=(played.categories||[played.category]).map(v=>String(v).toLowerCase()),pt=(played.tags||[]).map(v=>String(v).toLowerCase());category+=cats.filter(v=>pc.includes(v)).length*Math.min(3,(x.plays||0)*.28);tag+=tags.filter(v=>pt.includes(v)).length*Math.min(4,(x.plays||0)*.55);if(id===g.id)history+=Math.min(8,(x.plays||0)*1.5)}
+ for(const [id,x] of Object.entries(gameWeights)){if(!x.plays&&!x.seconds)continue;const played=games.find(v=>v.id===id);if(!played)continue;const pc=(played.categories||[played.category]).map(v=>String(v).toLowerCase()),pt=(played.tags||[]).map(v=>String(v).toLowerCase()),engagement=Math.min(4,(x.plays||0)*.28+(x.seconds||0)/900);category+=cats.filter(v=>pc.includes(v)).length*engagement;tag+=tags.filter(v=>pt.includes(v)).length*Math.min(5,engagement*1.7);if(id===g.id)history+=Math.min(8,(x.plays||0)*1.5)}
  for(const item of interactionProfile.searches||[]){const q=item.q||"";if(cats.some(v=>v.includes(q)||q.includes(v)))category+=.45;if(tags.some(v=>v.includes(q)||q.includes(v)))tag+=.65}
  const popularity=Math.log1p(Math.max(0,Number(g.popularityScore||0)))*1.2+Math.log1p(Math.max(0,Number(g.playCount||0)))*.35,freshness=gameFreshness(g)*5;
  const recency=stat.lastPlayed?Math.max(0,4-(Date.now()-stat.lastPlayed)/(1000*60*60*24)):0;
@@ -208,7 +208,7 @@ function relatedGames(game,limit=6){return games.filter(g=>g.id!==game.id&&(g.ca
 function renderGamePage(game,similarList=[],popularList=[],recommendedList=[]){
  const embed=safeEmbedConfig(game);
  const tags=[game.category,...(Array.isArray(game.tags)?game.tags:[])].filter(Boolean).slice(0,7);
- const related=similarList.length?similarList:relatedGames(game);
+ const related=(similarList.length?similarList:relatedGames(game)).sort((a,b)=>recScore(b,"personal")-recScore(a,"personal")).slice(0,8);
  const popular=(popularList.length?popularList:collections.find(c=>c.key==="popular").ids.map(id=>games.find(g=>g.id===id)).filter(Boolean)).filter(g=>g.id!==game.id).slice(0,4);
  const recentGames=recent.map(id=>games.find(g=>g.id===id)).filter(g=>g&&g.id!==game.id).slice(0,4);
  const recommendations=(recommendedList.length?recommendedList:collections.find(c=>c.key==="recommended").ids.map(id=>games.find(g=>g.id===id)).filter(Boolean)).filter(g=>g.id!==game.id).slice(0,4);
