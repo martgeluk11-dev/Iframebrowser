@@ -134,6 +134,21 @@ let browseParams=null,browsePageNumber=1;
 function browsePage(title,desc,list,pagination,params){
  browseParams=params||null;browsePageNumber=1;
  return '<div class="browse-head"><div><h1>'+title+'</h1><p>'+desc+'</p></div><div class="browse-tools"><select class="sort-select" id="sortSelect" aria-label="Sort games"><option value="popular">Most Popular</option><option value="newest">Recently Added</option><option value="rating">Highest Rated</option><option value="title">A–Z</option></select></div></div><div class="browse-grid" id="browseGrid">'+list.map(gameCard).join("")+'</div>'+(pagination&&pagination.hasMore?'<div class="browse-more"><button class="play-btn" id="loadMoreGames">Load more games</button></div>':"");
+ }
+function categorySection(title,list){if(!list||!list.length)return "";return '<section class="category-section"><div class="section-head"><h2 class="section-title"><span class="accent-line"></span>'+title+'</h2></div><div class="game-row">'+list.map(gameCard).join("")+'</div></section>'}
+function renderCategoryPage(data){
+ const c=data.category,items=data.games.data||[];
+ browseParams={category:c.slug,sort:"popular",limit:24};browsePageNumber=1;
+ const featuredItems=data.featured.length?data.featured:data.popular.slice(0,4);
+ let out='<div class="category-hero"><div><div class="category-kicker">Explore category</div><h1>'+escapeHtml(c.name)+'</h1><p>'+escapeHtml(c.description)+'</p></div><div class="category-count">'+c.gameCount+' games</div></div>';
+ out+=categorySection("Featured Games",featuredItems);
+ out+=categorySection("Most Popular",data.popular);
+ out+=categorySection("Recently Added",data.recent);
+ out+=categorySection("Recommended for this category",data.recommendations);
+ out+='<div class="category-all-head"><h2>All '+escapeHtml(c.name)+' Games</h2><div class="browse-tools"><select class="sort-select" id="sortSelect" aria-label="Sort category games"><option value="popular" selected>Most Popular</option><option value="newest">Recently Added</option><option value="rating">Highest Rated</option><option value="title">A–Z</option></select></div></div>';
+ out+='<div class="browse-grid" id="browseGrid">'+items.map(gameCard).join("")+'</div>';
+ if(data.games.pagination.hasMore)out+='<div class="browse-more"><button class="play-btn" id="loadMoreGames">Load more games</button></div>';
+ return out;
 }
 let gameLoadTimer=null;
 function safeEmbedConfig(game){
