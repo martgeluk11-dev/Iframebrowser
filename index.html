@@ -163,7 +163,7 @@ function recScore(g,mode="personal",exclude=new Set()){
  if((interactionProfile.lastPlayed||[]).slice(0,3).includes(g.id)&&mode!=="because")score-=8;
  return score;
 }
-function rankedGames(mode="personal",limit=8,excludeIds=[]){const ex=new Set(excludeIds);return [...games].filter(g=>!ex.has(g.id)).map(g=>({g,score:recScore(g,mode,ex)})).sort((a,b)=>b.score-a.score||Number(b.popularityScore||0)-Number(a.popularityScore||0)).slice(0,limit).map(x=>x.g)}
+function rankedGames(mode="personal",limit=8,excludeIds=[]){const ex=new Set(excludeIds);return [...games].filter(g=>!ex.has(g.id)&&(mode!=="new"||gameFreshness(g)>0)).map(g=>({g,score:recScore(g,mode,ex)})).sort((a,b)=>b.score-a.score||Number(b.popularityScore||0)-Number(a.popularityScore||0)).slice(0,limit).map(x=>x.g)}
 function recommendationSection(title,key,list){if(!list?.length)return "";return '<section class="section"><div class="section-head"><h2 class="section-title"><span class="accent-line"></span>'+title+'</h2><a class="view-all" href="#/collection/'+key+'">View all <span aria-hidden="true">›</span></a></div><div class="game-row">'+list.map(gameCard).join("")+'</div></section>'}
 function buildPersonalizedSections(){
  const played=(interactionProfile.lastPlayed||recent||[]).map(id=>games.find(g=>g.id===id)).filter(Boolean),favIds=new Set(favorites);
