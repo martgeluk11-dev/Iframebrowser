@@ -149,7 +149,7 @@ function recScore(g,mode="personal",exclude=new Set()){
  const stat=gameStat(g.id),fav=favorites.includes(g.id),cats=(g.categories||[g.category]).filter(Boolean).map(x=>String(x).toLowerCase()),tags=(g.tags||[]).map(x=>String(x).toLowerCase());
  const catWeights=interactionProfile.categories||{},gameWeights=interactionProfile.games||{};
  let category=0,tag=0,history=0;
- for(const c of cats)category+=Math.min(3,(catWeights[slugify(c)]?.visits||catWeights[c]?.visits||0)*.35);
+ for(const c of cats){const key=c.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");category+=Math.min(3,(catWeights[key]?.visits||catWeights[c]?.visits||0)*.35)}
  for(const [id,x] of Object.entries(gameWeights)){if(!x.plays&&!x.seconds)continue;const played=games.find(v=>v.id===id);if(!played)continue;const pc=(played.categories||[played.category]).map(v=>String(v).toLowerCase()),pt=(played.tags||[]).map(v=>String(v).toLowerCase()),engagement=Math.min(4,(x.plays||0)*.28+(x.seconds||0)/900);category+=cats.filter(v=>pc.includes(v)).length*engagement;tag+=tags.filter(v=>pt.includes(v)).length*Math.min(5,engagement*1.7);if(id===g.id)history+=Math.min(8,(x.plays||0)*1.5)}
  for(const item of interactionProfile.searches||[]){const q=item.q||"";if(cats.some(v=>v.includes(q)||q.includes(v)))category+=.45;if(tags.some(v=>v.includes(q)||q.includes(v)))tag+=.65}
  const popularity=Math.log1p(Math.max(0,Number(g.popularityScore||0)))*1.2+Math.log1p(Math.max(0,Number(g.playCount||0)))*.35,freshness=gameFreshness(g)*5;
