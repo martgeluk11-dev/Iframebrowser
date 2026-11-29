@@ -138,6 +138,7 @@ function browsePage(title,desc,list,pagination,params){
 function categorySection(title,list){if(!list||!list.length)return "";return '<section class="category-section"><div class="section-head"><h2 class="section-title"><span class="accent-line"></span>'+title+'</h2></div><div class="game-row">'+list.map(gameCard).join("")+'</div></section>'}
 function renderCategoryPage(data){
  const c=data.category,items=data.games.data||[];
+ for(const list of [data.featured,data.popular,data.recent,data.recommendations,items])for(const g of list||[])if(g&&!games.some(x=>x.id===g.id))games.push(g);
  browseParams={category:c.slug,sort:"popular",limit:24};browsePageNumber=1;
  const featuredItems=data.featured.length?data.featured:data.popular.slice(0,4);
  let out='<div class="category-hero"><div><div class="category-kicker">Explore category</div><h1>'+escapeHtml(c.name)+'</h1><p>'+escapeHtml(c.description)+'</p></div><div class="category-count">'+c.gameCount+' games</div></div>';
