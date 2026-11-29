@@ -144,6 +144,7 @@ function startPlaySession(id){if(activePlaySession?.id===id)return;flushPlayTime
 document.addEventListener("visibilitychange",()=>{if(document.hidden)flushPlayTime();else if(activePlaySession)activePlaySession.started=Date.now()});
 window.addEventListener("pagehide",flushPlayTime);
 function gameFreshness(g){const t=Date.parse(g.createdAt||g.releaseDate||"");if(!Number.isFinite(t))return 0;return Math.max(0,1-(Date.now()-t)/(1000*60*60*24*90))}
+const RECOMMENDATION_WEIGHTS={category:1.35,tags:1.6,history:1.0,favorites:5,popularity:1.0,freshness:1.0,recency:1.0};
 function recScore(g,mode="personal",exclude=new Set()){
  const stat=gameStat(g.id),fav=favorites.includes(g.id),cats=(g.categories||[g.category]).filter(Boolean).map(x=>String(x).toLowerCase()),tags=(g.tags||[]).map(x=>String(x).toLowerCase());
  const catWeights=interactionProfile.categories||{},gameWeights=interactionProfile.games||{};
@@ -153,7 +154,7 @@ function recScore(g,mode="personal",exclude=new Set()){
  for(const item of interactionProfile.searches||[]){const q=item.q||"";if(cats.some(v=>v.includes(q)||q.includes(v)))category+=.45;if(tags.some(v=>v.includes(q)||q.includes(v)))tag+=.65}
  const popularity=Math.log1p(Math.max(0,Number(g.popularityScore||0)))*1.2+Math.log1p(Math.max(0,Number(g.playCount||0)))*.35,freshness=gameFreshness(g)*5;
  const recency=stat.lastPlayed?Math.max(0,4-(Date.now()-stat.lastPlayed)/(1000*60*60*24)):0;
- let score=category*1.35+tag*1.6+Math.min(12,history)+popularity+freshness+recency+(fav?5:0);
+ let score=category*RECOMMENDATION_WEIGHTS.category+tag*RECOMMENDATION_WEIGHTS.tags+Math.min(12,history)*RECOMMENDATION_WEIGHTS.history+popularity*RECOMMENDATION_WEIGHTS.popularity+freshness*RECOMMENDATION_WEIGHTS.freshness+recency*RECOMMENDATION_WEIGHTS.recency+(fav?RECOMMENDATION_WEIGHTS.favorites:0);
  if(mode==="trending")score=popularity*1.5+freshness*1.8+Math.log1p(Number(g.playCount||0))*.5;
  if(mode==="weekly")score=popularity*1.7+freshness*.8+Math.log1p(Number(g.playCount||0))*.7;
  if(mode==="new")score=freshness*3+popularity*.35;
@@ -166,14 +167,16 @@ function rankedGames(mode="personal",limit=8,excludeIds=[]){const ex=new Set(exc
 function recommendationSection(title,key,list){if(!list?.length)return "";return '<section class="section"><div class="section-head"><h2 class="section-title"><span class="accent-line"></span>'+title+'</h2><a class="view-all" href="#/collection/'+key+'">View all <span aria-hidden="true">›</span></a></div><div class="game-row">'+list.map(gameCard).join("")+'</div></section>'}
 function buildPersonalizedSections(){
  const played=(interactionProfile.lastPlayed||recent||[]).map(id=>games.find(g=>g.id===id)).filter(Boolean),favIds=new Set(favorites);
- const personalized=rankedGames("personal",8,[...favIds]),trending=rankedGames("trending",8,[]),weekly=rankedGames("weekly",8,[]),fresh=rankedGames("new",8,played.slice(0,2).map(g=>g.id));
+ const personal=rankedGames("personal",8,[...favIds]),used=new Set(personal.map(g=>g.id));
+ const trending=rankedGames("trending",8,[...used]);trending.forEach(g=>used.add(g.id));
+ const weekly=rankedGames("weekly",8,[...used]);weekly.forEach(g=>used.add(g.id));
+ const fresh=rankedGames("new",8,[...used,...played.slice(0,2).map(g=>g.id)]);
  const base=played[0];let because=[];
- if(base){const c=(base.categories||[base.category]).filter(Boolean).map(x=>String(x).toLowerCase()),t=(base.tags||[]).map(x=>String(x).toLowerCase());because=games.filter(g=>g.id!==base.id).map(g=>({g,score:(g.categories||[g.category]).filter(x=>c.includes(String(x).toLowerCase())).length*4+(g.tags||[]).filter(x=>t.includes(String(x).toLowerCase())).length*3+Math.log1p(Number(g.popularityScore||0))})).sort((a,b)=>b.score-a.score).slice(0,8).map(x=>x.g)}
+ if(base){const c=(base.categories||[base.category]).filter(Boolean).map(x=>String(x).toLowerCase()),t=(base.tags||[]).map(x=>String(x).toLowerCase());because=games.filter(g=>g.id!==base.id&&!used.has(g.id)).map(g=>({g,score:(g.categories||[g.category]).filter(x=>c.includes(String(x).toLowerCase())).length*4+(g.tags||[]).filter(x=>t.includes(String(x).toLowerCase())).length*3+Math.log1p(Number(g.popularityScore||0))})).sort((a,b)=>b.score-a.score).slice(0,8).map(x=>x.g)}
  const cold=!Object.keys(interactionProfile.games||{}).length&&!Object.keys(interactionProfile.categories||{}).length&&!(interactionProfile.searches||[]).length&&!favorites.length;
- return [recommendationSection(cold?"Popular Picks to Get Started":"Recommended For You","recommended",cold?weekly:personalized),base?recommendationSection("Because You Played "+base.title,"recommended",because):"",recommendationSection("Trending Games","trending",trending),recommendationSection("Popular This Week","popular",weekly),recommendationSection("New Games You Might Like","new",fresh)].join("");
+ return [recommendationSection(cold?"Popular Picks to Get Started":"Recommended For You","recommended",cold?personal:personal),base?recommendationSection("Because You Played "+base.title,"recommended",because):"",recommendationSection("Trending Games","trending",trending),recommendationSection("Popular This Week","popular",weekly),recommendationSection("New Games You Might Like","new",fresh)].join("");
 }
-
-async function homePage(){const [popular,hero]=await Promise.all([catalogRequest("/api/games?sort=popular&limit=60"),catalogRequest("/api/games?featured=true&sort=popular&limit=3")]);games=popular.data||games;const picks=hero.data.length?hero.data:games.slice(0,3);if(picks.length)featured=picks.map(g=>({id:g.id,title:g.title,desc:g.desc||g.description||"Discover this featured game on Playfield.",meta:(g.category||"FEATURED").toUpperCase()+" · PLAY NOW"}));return renderHero()+buildPersonalizedSections()+collections.filter(c=>["multiplayer","editors","relaxing"].includes(c.key)).map(section=>sectionMarkup({...section,games:rankedGames("personal",8)})).join("")}
+async function homePage(){const [pages,hero]=await Promise.all([Promise.all([1,2,3].map(page=>catalogRequest("/api/games?sort=popular&limit=60&page="+page))),catalogRequest("/api/games?featured=true&sort=popular&limit=3")]);games=pages.flatMap(x=>x.data||[]);const picks=hero.data.length?hero.data:games.slice(0,3);if(picks.length)featured=picks.map(g=>({id:g.id,title:g.title,desc:g.desc||g.description||"Discover this featured game on Playfield.",meta:(g.category||"FEATURED").toUpperCase()+" · PLAY NOW"}));return renderHero()+buildPersonalizedSections()+collections.filter(c=>["multiplayer","editors","relaxing"].includes(c.key)).map(section=>sectionMarkup({...section,games:rankedGames("personal",8)})).join("")}
 let browseParams=null,browsePageNumber=1;
 function browsePage(title,desc,list,pagination,params){
  browseParams=params||null;browsePageNumber=1;
