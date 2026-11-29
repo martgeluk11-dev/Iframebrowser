@@ -234,7 +234,8 @@ function releaseGameInput(){
  document.body.setAttribute("tabindex","-1");
  document.body.focus({preventScroll:true});
 }
-document.addEventListener("contextmenu",e=>{if(e.target===document.getElementById("gameIframe"))e.preventDefault()},true);\nfunction initGamePlayer(slug){
+document.addEventListener("contextmenu",e=>{if(e.target===document.getElementById("gameIframe"))e.preventDefault()},true);
+function initGamePlayer(slug){
  if(gameLoadTimer){clearTimeout(gameLoadTimer);gameLoadTimer=null}
  const game=games.find(g=>g.id===slug||g.slug===slug);const embed=safeEmbedConfig(game);if(!embed)return;
  const frame=document.getElementById("gameIframe");if(!frame)return;
