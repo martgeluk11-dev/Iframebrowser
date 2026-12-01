@@ -1,0 +1,3341 @@
+[
+  {
+    "title": "Race",
+    "slug": "race",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Nitro Car",
+    "slug": "nitro-car",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Blox.Party",
+    "slug": "blox-party",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Party",
+    "categories": [
+      "Party"
+    ],
+    "tags": [
+      "party"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Race 2",
+    "slug": "race-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Only Up!",
+    "slug": "only-up",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Real Kart",
+    "slug": "real-kart",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Flip Rush",
+    "slug": "flip-rush",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "67 Clicker",
+    "slug": "67-clicker",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Clicker",
+    "categories": [
+      "Clicker"
+    ],
+    "tags": [
+      "clicker"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "2048 Snake",
+    "slug": "2048-snake",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Pac-Man 2027",
+    "slug": "pac-man-2027",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Table Tennis Tour",
+    "slug": "table-tennis-tour",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Snow Rush 3D",
+    "slug": "snow-rush-3d",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Football Aim",
+    "slug": "football-aim",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Your Life Simulator",
+    "slug": "your-life-simulator",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Keyboard Escape",
+    "slug": "keyboard-escape",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Obby",
+    "slug": "obby",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Level 2",
+    "slug": "level-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Dash.io",
+    "slug": "dash-io",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Wave 3D",
+    "slug": "wave-3d",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Climb Hard",
+    "slug": "climb-hard",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Dune Dash",
+    "slug": "dune-dash",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Aura Check",
+    "slug": "aura-check",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Casual",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "casual"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Brainrot Factory",
+    "slug": "brainrot-factory",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Trace Puzzle",
+    "slug": "trace-puzzle",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Bus Simulator",
+    "slug": "bus-simulator",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Truck Simulator",
+    "slug": "truck-simulator",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Tram Simulator",
+    "slug": "tram-simulator",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Football Blast",
+    "slug": "football-blast",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Real Pool 3D",
+    "slug": "real-pool-3d",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Zero to Millionaire!",
+    "slug": "zero-to-millionaire",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Supermarket Simulator",
+    "slug": "supermarket-simulator",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Color Puzzle",
+    "slug": "color-puzzle",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Vortex Tunnel",
+    "slug": "vortex-tunnel",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "RocketGoal.io",
+    "slug": "rocketgoal-io",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "2048 Cupcakes",
+    "slug": "2048-cupcakes",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Brainrot Online",
+    "slug": "brainrot-online",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Casual",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "casual"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basket Random",
+    "slug": "basket-random",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Soccer Random",
+    "slug": "soccer-random",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Volley Random",
+    "slug": "volley-random",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Tsunami Brainrots",
+    "slug": "tsunami-brainrots",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Obby: Swing for Brainrots",
+    "slug": "obby-swing-for-brainrots",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Obby Dragon Training",
+    "slug": "obby-dragon-training",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Rainbow Tower",
+    "slug": "rainbow-tower",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Escape Tsunami",
+    "slug": "escape-tsunami",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Noobik Swing",
+    "slug": "noobik-swing",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Kart Bros",
+    "slug": "kart-bros",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "TAG",
+    "slug": "tag",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Party",
+    "categories": [
+      "Party"
+    ],
+    "tags": [
+      "party"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Baseball Bros",
+    "slug": "baseball-bros",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basket Bros",
+    "slug": "basket-bros",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basket Bros 27",
+    "slug": "basket-bros-27",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Football Bros",
+    "slug": "football-bros",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Soccer Bros",
+    "slug": "soccer-bros",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Soccer Bros 2",
+    "slug": "soccer-bros-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Ninja Parkour",
+    "slug": "ninja-parkour",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Grow a Garden",
+    "slug": "grow-a-garden",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "OvO 2",
+    "slug": "ovo-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Free Rider 3",
+    "slug": "free-rider-3",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Taco Stand",
+    "slug": "taco-stand",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Speed per Click",
+    "slug": "speed-per-click",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Clicker",
+    "categories": [
+      "Clicker"
+    ],
+    "tags": [
+      "clicker"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Google Feud",
+    "slug": "google-feud",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Trivia",
+    "categories": [
+      "Trivia"
+    ],
+    "tags": [
+      "trivia"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Obby: Climb and Slide 2",
+    "slug": "obby-climb-and-slide-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Pixel Speedrun",
+    "slug": "pixel-speedrun",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Spacebar Clicker",
+    "slug": "spacebar-clicker",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Clicker",
+    "categories": [
+      "Clicker"
+    ],
+    "tags": [
+      "clicker"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Lemon Clicker",
+    "slug": "lemon-clicker",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Clicker",
+    "categories": [
+      "Clicker"
+    ],
+    "tags": [
+      "clicker"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Obby Faster",
+    "slug": "obby-faster",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Chicken",
+    "slug": "chicken",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Tall.io",
+    "slug": "tall-io",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "N-gon",
+    "slug": "n-gon",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Sandbox",
+    "slug": "sandbox",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sandbox",
+    "categories": [
+      "Sandbox"
+    ],
+    "tags": [
+      "sandbox"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Paper.io 2",
+    "slug": "paper-io-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Drift RU",
+    "slug": "drift-ru",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Run 3",
+    "slug": "run-3",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Spiral Roll",
+    "slug": "spiral-roll",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Snow Rider",
+    "slug": "snow-rider",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Love Tester",
+    "slug": "love-tester",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Casual",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "casual"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "3dash Level Editor",
+    "slug": "3dash-level-editor",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Only Racer",
+    "slug": "only-racer",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Cluster Rush",
+    "slug": "cluster-rush",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Escape School",
+    "slug": "escape-school",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Football & Legends",
+    "slug": "football-legends",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Penalty Kick",
+    "slug": "penalty-kick",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Merge Fruits",
+    "slug": "merge-fruits",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Tube Jumpers",
+    "slug": "tube-jumpers",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Aquapark Idle",
+    "slug": "aquapark-idle",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Bounce Blitz",
+    "slug": "bounce-blitz",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Robby Blocks",
+    "slug": "robby-blocks",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basket & Ball",
+    "slug": "basket-ball",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Block Blast!",
+    "slug": "block-blast",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Windows 7 Game",
+    "slug": "windows-7-game",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Casual",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "casual"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Helix Jump",
+    "slug": "helix-jump",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Fast Runner",
+    "slug": "fast-runner",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Diggy",
+    "slug": "diggy",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Wall Paint",
+    "slug": "wall-paint",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Sweet Swap",
+    "slug": "sweet-swap",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Solo Striker",
+    "slug": "solo-striker",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Pizza Clicker",
+    "slug": "pizza-clicker",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Clicker",
+    "categories": [
+      "Clicker"
+    ],
+    "tags": [
+      "clicker"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Cookie Clicker",
+    "slug": "cookie-clicker",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Clicker",
+    "categories": [
+      "Clicker"
+    ],
+    "tags": [
+      "clicker"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Duck Duck Clicker",
+    "slug": "duck-duck-clicker",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Clicker",
+    "categories": [
+      "Clicker"
+    ],
+    "tags": [
+      "clicker"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Achievement Unlocked",
+    "slug": "achievement-unlocked",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Big Tower Tiny Square 2",
+    "slug": "big-tower-tiny-square-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Jump Sprint",
+    "slug": "jump-sprint",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Business Simulator",
+    "slug": "business-simulator",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Chatter Paws",
+    "slug": "chatter-paws",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Casual",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "casual"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "UNO",
+    "slug": "uno",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Board",
+    "categories": [
+      "Board"
+    ],
+    "tags": [
+      "board"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Mom I'm Sleeping!",
+    "slug": "mom-i-m-sleeping",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Casual",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "casual"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Obby %99 Will Lose",
+    "slug": "obby-99-will-lose",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Turn the Road",
+    "slug": "turn-the-road",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Traffic Run",
+    "slug": "traffic-run",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Fishing.io",
+    "slug": "fishing-io",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Casual",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "casual"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Pac-Man",
+    "slug": "pac-man",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Tanuki Sunset",
+    "slug": "tanuki-sunset",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basketball Physics",
+    "slug": "basketball-physics",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Doodle Jump",
+    "slug": "doodle-jump",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Skyway Rush",
+    "slug": "skyway-rush",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Paper.io 3D",
+    "slug": "paper-io-3d",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Papers.io Mania",
+    "slug": "papers-io-mania",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Civiballs",
+    "slug": "civiballs",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "PolyBilliards",
+    "slug": "polybilliards",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Taxi Drift",
+    "slug": "taxi-drift",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Drag Racer V3",
+    "slug": "drag-racer-v3",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Electric Box 2",
+    "slug": "electric-box-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Factory Balls 3",
+    "slug": "factory-balls-3",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Fancy Pants Adventure",
+    "slug": "fancy-pants-adventure",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Fire and Ice",
+    "slug": "fire-and-ice",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Fireboy and Watergirl",
+    "slug": "fireboy-and-watergirl",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Fireboy and Watergirl 3",
+    "slug": "fireboy-and-watergirl-3",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Animal Raceway",
+    "slug": "animal-raceway",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Woobies",
+    "slug": "woobies",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Tic-tac-toe",
+    "slug": "tic-tac-toe",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Board",
+    "categories": [
+      "Board"
+    ],
+    "tags": [
+      "board"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Two Ball 3D",
+    "slug": "two-ball-3d",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "JustFall.lol",
+    "slug": "justfall-lol",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Two Neon Boxes",
+    "slug": "two-neon-boxes",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Noob Miner",
+    "slug": "noob-miner",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Simulation",
+    "categories": [
+      "Simulation"
+    ],
+    "tags": [
+      "simulation"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Snake",
+    "slug": "snake",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Chess",
+    "slug": "chess",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Board",
+    "categories": [
+      "Board"
+    ],
+    "tags": [
+      "board"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Tetris",
+    "slug": "tetris",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Snowball.io",
+    "slug": "snowball-io",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Racing Jump",
+    "slug": "racing-jump",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "3 Slices",
+    "slug": "3-slices",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Ping Pong Chaos",
+    "slug": "ping-pong-chaos",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Idle Breakout",
+    "slug": "idle-breakout",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Minicars Soccer",
+    "slug": "minicars-soccer",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Climbing Over It",
+    "slug": "climbing-over-it",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Stumble Guys",
+    "slug": "stumble-guys",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Party",
+    "categories": [
+      "Party"
+    ],
+    "tags": [
+      "party"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Worlds Hardest Game 2",
+    "slug": "worlds-hardest-game-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Puzzle",
+    "categories": [
+      "Puzzle"
+    ],
+    "tags": [
+      "puzzle"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "8 Ball Pool",
+    "slug": "8-ball-pool",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "1 On 1 Basketball",
+    "slug": "1-on-1-basketball",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basketball Stars 2019",
+    "slug": "basketball-stars-2019",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Tiny Fishing",
+    "slug": "tiny-fishing",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Casual",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "casual"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basket Slam Dunk 2",
+    "slug": "basket-slam-dunk-2",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basketball Stars",
+    "slug": "basketball-stars",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Moto X3M Winter",
+    "slug": "moto-x3m-winter",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Moto X3M Pool Party",
+    "slug": "moto-x3m-pool-party",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Racing",
+    "categories": [
+      "Racing"
+    ],
+    "tags": [
+      "racing"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Hole.io",
+    "slug": "hole-io",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Arcade",
+    "categories": [
+      "Arcade"
+    ],
+    "tags": [
+      "arcade"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Basketball Legends",
+    "slug": "basketball-legends",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "tags": [
+      "sports"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Vex 5",
+    "slug": "vex-5",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Vex 6",
+    "slug": "vex-6",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Vex 7",
+    "slug": "vex-7",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  },
+  {
+    "title": "Vex 8",
+    "slug": "vex-8",
+    "description": "Catalog entry imported from the Classroom Resources game list. Playable embed and availability have not yet been verified.",
+    "category": "Platformer",
+    "categories": [
+      "Platformer"
+    ],
+    "tags": [
+      "platformer"
+    ],
+    "sourceProvider": "Classroom Resources (title list)",
+    "embedStatus": "not_configured",
+    "availabilityStatus": "catalog_only",
+    "popularityScore": 0,
+    "playCount": 0,
+    "featured": false,
+    "verified": false,
+    "mobileCompatible": false,
+    "multiplayer": false
+  }
+]
