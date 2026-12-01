@@ -68,3 +68,17 @@ CREATE INDEX IF NOT EXISTS idx_games_verified ON games(verified, availability_st
 CREATE INDEX IF NOT EXISTS idx_games_multiplayer ON games(multiplayer);
 CREATE INDEX IF NOT EXISTS idx_game_tags_tag ON game_tags(tag_id, game_id);
 CREATE INDEX IF NOT EXISTS idx_game_controls_control ON game_controls(control_id, game_id);
+
+CREATE TABLE IF NOT EXISTS game_categories (
+  game_id TEXT NOT NULL REFERENCES games(id) ON DELETE CASCADE,
+  category_id INTEGER NOT NULL REFERENCES categories(id) ON DELETE CASCADE,
+  PRIMARY KEY (game_id, category_id)
+);
+CREATE INDEX IF NOT EXISTS idx_game_categories_category ON game_categories(category_id, game_id);
+
+CREATE VIRTUAL TABLE IF NOT EXISTS games_search USING fts5(
+  game_id UNINDEXED, title, slug, developer, categories, tags
+);
+CREATE VIRTUAL TABLE IF NOT EXISTS games_search_trigram USING fts5(
+  game_id UNINDEXED, title, developer, categories, tags, tokenize='trigram'
+);
